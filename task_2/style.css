@@ -1,0 +1,181 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+
+.header{
+    
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+
+
+    
+    
+    
+}
+
+.container {
+    background-image: url("image1.png"); 
+    background-size: cover;
+      height: 100vh;
+      width: 100%;
+    background-position: center;   
+   
+
+}
+
+
+.logo {
+    font-family: montserrat;
+    font-size: 38px;
+    color: white;
+    
+    margin-left: 10px;
+    margin-top: 10px;
+    text-align: left;
+     
+    
+}
+
+
+.home, .About, .pages {
+    
+    text-align: center;
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+    margin-left: 70px;
+    margin-top: 200px;
+    margin-right: 50px;
+    padding: 20px 20px;
+
+}
+
+
+.login {
+    background-color: #2da884;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-top: 100px;
+    
+   
+
+
+    
+}
+
+.signup {
+    color: #2da884;
+    background-color: white;
+    padding:5px 15px;
+    border: none ;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-top: 100px;
+    margin-left: 10px;
+    
+  
+    
+  
+}
+
+
+
+.content-big {
+
+    color: white;
+    margin-right: 50px;
+    margin-left: 100px; 
+    text-align: center;
+    font-size: 90px;
+    font-family: montserrat;
+    font-style: bold;
+}
+
+.content-small {
+    
+    margin-right: 150px;
+    margin-left: 150px; 
+    text-align: center;
+    color: white;
+    font-size: 16px;
+    font-family: plus jakarta sans;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+
+.getstarted{
+    background-color: #2da884;
+        color: white;
+        padding: 5px 15px;
+        border: none;
+        border-radius: 20px;
+        text-decoration: none;
+        margin-top: 50px;
+        text-align: center;
+        margin-left: 450px;
+        margin-bottom: 20px;
+}
+     
+
+
+.learnmore{
+    color: #2da884;
+        background-color: white;
+        padding: 5px 5px;
+        border: none;
+        border-radius: 20px;
+        text-decoration: none;
+        margin-top: 100px;
+        margin-left: 10px;
+        margin-bottom: 20px;
+        text-align: center;
+        
+        
+        
+}
+
+.stats {
+    width: 80%;
+    background: white;
+    margin: auto;
+    padding: 20px 10px;
+    border-radius: 15px;
+    text-align: center;
+
+    position: relative;
+    top: -115px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+.item {
+    display: inline-block;
+    width: 22%;
+    vertical-align: middle;
+}
+
+.item:not(:last-child) {
+    border-right: 1px solid #ddd;
+}
+
+
+.item h2 {
+    color: #2ecc71;
+    margin-bottom: 5px;
+}
+
+.item p {
+    font-size: 12px;
+    color: gray;
+}
